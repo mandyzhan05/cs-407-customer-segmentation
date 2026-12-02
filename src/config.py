@@ -132,11 +132,11 @@ UPDATED_COLUMN_ROLES = {
 }
 
 # Derive each feature from each column role
-def columns(role):
+def columns(dictionary, role):
     '''
-    Derive features from COLUMN_ROLES based on its assigned role.
+    Derive features from a data dictionary based on its assigned role.
 
     Params:
-    role (str): Type of role assigned to the column in COLUMN_ROLES
+    role (str): Type of role assigned to a column from the dictionary
     '''
-    return [c for c, r in COLUMN_ROLES.items() if r == role]
+    return [c for c, r in dictionary.items() if r == role]
