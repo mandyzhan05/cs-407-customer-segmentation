@@ -137,6 +137,7 @@ def columns(dictionary, role):
     Derive features from a data dictionary based on its assigned role.
 
     Params:
+    dictionary (dict): Data dictionary containing feature and role
     role (str): Type of role assigned to a column from the dictionary
     '''
     return [c for c, r in dictionary.items() if r == role]
