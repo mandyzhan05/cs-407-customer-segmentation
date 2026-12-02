@@ -141,3 +141,7 @@ def columns(dictionary, role):
     role (str): Type of role assigned to a column from the dictionary
     '''
     return [c for c, r in dictionary.items() if r == role]
+
+# Batch hyperparameters
+BATCH_SIZE = 10000
+RANDOM_SEED = 42
