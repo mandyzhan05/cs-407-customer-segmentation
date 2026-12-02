@@ -65,3 +65,13 @@ COLUMN_ROLES = {
     "return_rate": "cluster",
     "recency_days": "cluster"
 }
+
+# Derive each feature from each column role
+def columns(role):
+    '''
+    Derive features from COLUMN_ROLES based on its assigned role.
+
+    Params:
+    role (str): Type of role assigned to the column in COLUMN_ROLES
+    '''
+    return [c for c, r in COLUMN_ROLES.items() if r == role]
