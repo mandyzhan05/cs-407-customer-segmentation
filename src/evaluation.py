@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+from scipy import stats
 
 def holdout_tests(df, seg_col = "segment"):
     '''
