@@ -2,13 +2,12 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]  # Project root, independent of where Jupyter started
-PROC = ROOT / "data" / "processed"
+PROCESSED = ROOT / "data" / "processed"
 MODELS = ROOT / "models"
 RESULTS = ROOT / "results"
 
 BATCH_SIZE = 10000
 RANDOM_SEED = 42
-TEST_SIZE, VAL_SIZE = 0.10, 0.10
 
 # Column roles for each variable
 COLUMN_ROLES = {
